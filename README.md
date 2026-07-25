@@ -1,5 +1,10 @@
 # NS
 
+## NS Stats Tracker
+Tracks stats such as playtime, clicks, times the Enter key was hit (relevant to card farming!), packs opened, etc. Also adapted to dark mode (make sure to grab the correct version!)
+
+
+
 AskBidSheet
 
 What does it do?
